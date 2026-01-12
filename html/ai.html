@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>MACHAKOS UNIVERSITY</title>
+    <style>
+      /* simple layout: picture left, text right */
+      .id-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .id-photo {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 4px;
+        flex: 0 0 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <marquee behavior="scroll" direction="right" scrollamount="12"
+      >Little Fast Scrolling</marquee
+    >
+    <h2>STUDENT IDENTIFICATION CARD</h2>
+
+    <div class="id-row">
+      <!-- encode spaces as %20 or rename the file to remove spaces -->
+      <img
+        class="id-photo"
+        src="images/WhatsApp%20Image%202025-03-04%20at%2010.51.29_6505f508.jpg"
+        alt="photo"
+      />
+
+      <div>
+        <h3 id="name">Name: Antony Musembi</h3>
+        <p id="adm-no">ADM NO: J77-11326-2024</p>
+        <p id="prog">ENGINEERING AND TECHNOLOGY</p>
+        <p id="valid">09/2024 - 12/2029</p>
+      </div>
+    </div>
+  </body>
+</html>
